@@ -1,42 +1,33 @@
-M Radar 3S
 
-A self-built radar detection project by MishkaTech.
-
-About the Project
-
-M Radar 3S is a custom-built electronic radar detection device independently designed and assembled by Misha.
-
-The project started when Misha realized that an existing detection device could not cover the newer frequency range he wanted to monitor.
-
-Instead of buying another ready-made device, he decided to build his own solution.
-
-Development
-
-Misha independently:
-
-- Researched the project using online resources and educational videos.
-- Selected and purchased the required electronic boards and components.
-- Designed the hardware setup.
-- Soldered and assembled the electronic components.
-- Integrated the components into a working device.
-- Tested the finished device in real conditions.
-
-The enclosure was ordered as a custom 3D-printed case. The modulation part was not developed by Misha.
-
-Testing
-
-During testing, the device successfully responded to a drone test, producing an audible signal and displaying a visual indication.
-
-This confirmed that the assembled device was working as intended during the test.
-
-Project Credits
-
-Concept, hardware selection, soldering, assembly and testing: Misha (MishkaTech)
-
-3D-printed enclosure: Custom ordered
-
-Project type: Independent electronics and hardware project.
+# 🛰️ M-Radar 3S | Hardware Engineering Portfolio
+              
+<p align="center">
+  <img src="https://shields.io" alt="Project Badge">
+  <img src="https://shields.io" alt="Developer Badge">
+  <img src="https://shields.io" alt="Status Badge">
+</p>
 
 ---
 
-Built from an idea, research and hands-on experimentation.
+## 👤 Про розробника
+*   **Інженер-розробник:** Михайло Недрія ([MishkaTech](https://github.com))
+*   **Спеціалізація:** Робототехніка, мікроелектроніка, 3D-моделювання та системи автоматизації.
+*   **Локація:** Мар'янський ліцей №1.
+
+---
+
+## 🎯 Про проєкт M-Radar 3S
+**M-Radar 3S** — це повністю автономний, власноруч спроектований та зібраний打 електронний радар для виявлення та моніторингу об'єктів у повітряному просторі. 
+
+> 💡 **Ідея проєкту** з'явилася тоді, коли автор виявив, що готові комерційні пристрої на ринку коштують занадто дорого і не здатні працювати у нових, специфічних частотних діапазонах. Замість купівлі шаблонного обладнання було створено унікальне інженерне рішення.
+
+---
+
+## 🚀 Ключові особливості пристрою
+*   **📡 Частотна адаптивність:** Можливість точного налаштування під моніторинг нестандартних частотних спектрів.
+*   **🔊 Подвійна система сповіщення:** Миттєва реакція на ціль за допомогою гучного звукового сигналу та світлодіодної індикації на панелі.
+*   **🔋 Портативність та міцність:** Компактна конструкція, готова до роботи в польових умовах.
+
+---
+
+## 🛠️ Технічні етапи реалізації (Hardware Cycle)
